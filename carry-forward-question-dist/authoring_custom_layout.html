@@ -1,0 +1,167 @@
+<div class="lrn-qe-edit-form">
+    <span data-lrn-qe-label="stimulus"></span>
+    <span data-lrn-qe-input="stimulus" class="lrn-qe-ckeditor-lg"></span>
+
+    <!-- Where the learner's earlier answer comes from -->
+    <div class="lrn-qe-divider"></div>
+    <h4 class="lrn-qe-h4 lrn-qe-text-bold">Earlier answer (source)</h4>
+    <div class="lrn-qe-row-flex">
+        <div class="lrn-qe-col-xs-12">
+            <span data-lrn-qe-label="carry_rule_type"></span>
+            <span data-lrn-qe-input="carry_rule_type"></span>
+        </div>
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-6">
+            <span data-lrn-qe-label="source_response_id"></span>
+            <span data-lrn-qe-input="source_response_id"></span>
+        </div>
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-6">
+            <span data-lrn-qe-label="source_blank_index"></span>
+            <span data-lrn-qe-input="source_blank_index"></span>
+        </div>
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-6">
+            <span data-lrn-qe-label="source_item_reference"></span>
+            <span data-lrn-qe-input="source_item_reference"></span>
+        </div>
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-6">
+            <span data-lrn-qe-label="source_question_index"></span>
+            <span data-lrn-qe-input="source_question_index"></span>
+        </div>
+    </div>
+
+    <span data-lrn-qe-label="carry_template"></span>
+    <span data-lrn-qe-input="carry_template"></span>
+
+    <div class="lrn-qe-row-flex">
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-6">
+            <span data-lrn-qe-label="preview_carried_value" class="lrn-qe-text-bold"></span>
+            <span data-lrn-qe-input="preview_carried_value"></span>
+        </div>
+    </div>
+
+    <!-- Answer options (not used by the Calculation rule) -->
+    <div class="lrn-qe-divider"></div>
+    <span data-lrn-qe-label="options" class="lrn-qe-text-bold"></span>
+    <div data-lrn-qe-loop="options[*]" class="lrn-qe-row-flex">
+        <div class="lrn-qe-col-xs-12">
+            <span data-lrn-qe-label="options[*]"></span>
+            <span data-lrn-qe-action-remove="options[*]"></span>
+        </div>
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-8">
+            <span data-lrn-qe-label="options[*].label"></span>
+            <span data-lrn-qe-input="options[*].label"></span>
+        </div>
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-4">
+            <span data-lrn-qe-label="options[*].value"></span>
+            <span data-lrn-qe-input="options[*].value"></span>
+        </div>
+    </div>
+    <span data-lrn-qe-action-add="options"></span>
+    <div class="lrn-qe-row-flex">
+        <div class="lrn-qe-col-xs-12">
+            <span data-lrn-qe-input="multiple_responses" class="lrn-qe-inline-block lrn-qe-margin-right-sm"></span>
+            <span data-lrn-qe-label="multiple_responses" class="lrn-qe-inline-block"></span>
+        </div>
+    </div>
+
+    <!-- Rules: only the block for the selected rule type is shown (conditional_attributes) -->
+    <div class="lrn-qe-divider"></div>
+    <h4 class="lrn-qe-h4 lrn-qe-text-bold">Correct answer, given the earlier answer</h4>
+
+    <!-- number_bands -->
+    <span data-lrn-qe-label="number_bands"></span>
+    <div data-lrn-qe-loop="number_bands[*]" class="lrn-qe-row-flex">
+        <div class="lrn-qe-col-xs-12">
+            <span data-lrn-qe-label="number_bands[*]"></span>
+            <span data-lrn-qe-action-remove="number_bands[*]"></span>
+        </div>
+        <div class="lrn-qe-col-xs-6 lrn-qe-col-sm-3">
+            <span data-lrn-qe-label="number_bands[*].min"></span>
+            <span data-lrn-qe-input="number_bands[*].min"></span>
+        </div>
+        <div class="lrn-qe-col-xs-6 lrn-qe-col-sm-3">
+            <span data-lrn-qe-label="number_bands[*].max"></span>
+            <span data-lrn-qe-input="number_bands[*].max"></span>
+        </div>
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-6">
+            <span data-lrn-qe-label="number_bands[*].correct"></span>
+            <span data-lrn-qe-input="number_bands[*].correct"></span>
+        </div>
+    </div>
+    <span data-lrn-qe-action-add="number_bands"></span>
+
+    <!-- number_linear -->
+    <span data-lrn-qe-label="number_linear"></span>
+    <div class="lrn-qe-row-flex">
+        <div class="lrn-qe-col-xs-6 lrn-qe-col-sm-3">
+            <span data-lrn-qe-label="number_linear.multiplier"></span>
+            <span data-lrn-qe-input="number_linear.multiplier"></span>
+        </div>
+        <div class="lrn-qe-col-xs-6 lrn-qe-col-sm-3">
+            <span data-lrn-qe-label="number_linear.offset"></span>
+            <span data-lrn-qe-input="number_linear.offset"></span>
+        </div>
+        <div class="lrn-qe-col-xs-6 lrn-qe-col-sm-3">
+            <span data-lrn-qe-label="number_linear.tolerance"></span>
+            <span data-lrn-qe-input="number_linear.tolerance"></span>
+        </div>
+        <div class="lrn-qe-col-xs-6 lrn-qe-col-sm-3">
+            <span data-lrn-qe-label="number_linear.unit"></span>
+            <span data-lrn-qe-input="number_linear.unit"></span>
+        </div>
+    </div>
+
+    <!-- choice_map -->
+    <span data-lrn-qe-label="choice_map"></span>
+    <div data-lrn-qe-loop="choice_map[*]" class="lrn-qe-row-flex">
+        <div class="lrn-qe-col-xs-12">
+            <span data-lrn-qe-label="choice_map[*]"></span>
+            <span data-lrn-qe-action-remove="choice_map[*]"></span>
+        </div>
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-4">
+            <span data-lrn-qe-label="choice_map[*].source_value"></span>
+            <span data-lrn-qe-input="choice_map[*].source_value"></span>
+        </div>
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-8">
+            <span data-lrn-qe-label="choice_map[*].correct"></span>
+            <span data-lrn-qe-input="choice_map[*].correct"></span>
+        </div>
+    </div>
+    <span data-lrn-qe-action-add="choice_map"></span>
+
+    <!-- Points (all rules) + fixed answer (display_only) -->
+    <div class="lrn-qe-row-flex">
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-4">
+            <span data-lrn-qe-label="validation.valid_response.score"></span>
+            <span data-lrn-qe-input="validation.valid_response.score"></span>
+        </div>
+        <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-8">
+            <span data-lrn-qe-label="validation.valid_response.value"></span>
+            <span data-lrn-qe-input="validation.valid_response.value"></span>
+        </div>
+    </div>
+
+    <h4 class="lrn-qe-heading" data-lrn-qe-adv-toggle>
+        <button type="button" class="lrn-qe-form-label lrn-qe-margin-top-none lrn-qe-more-options" data-lrn-qe-section="more_options.heading">
+            <span class="lrn-qe-i-arrow lrn-qe-inline-block" data-lrn-qe-section="more_options.toggle"></span>
+            <span class="lrn-qe-inline-block lrn-qe-text-bold">
+                <label class="lrn-qe-label lrn-qe-form-label-name" data-lrn-qe-i18n-label="heading.moreOptions" value="More options"></label>
+            </span>
+        </button>
+    </h4>
+    <div data-lrn-qe-adv-content data-lrn-qe-section="more_options.content">
+        <div class="lrn-qe-row-flex" data-lrn-qe-layout-wrapper>
+            <div class="lrn-qe-col-xs-12">
+                <span data-lrn-qe-input="lock_after_answer" class="lrn-qe-inline-block lrn-qe-margin-right-sm"></span>
+                <span data-lrn-qe-label="lock_after_answer" class="lrn-qe-inline-block"></span>
+            </div>
+            <div class="lrn-qe-col-xs-12">
+                <span data-lrn-qe-label="waiting_message"></span>
+                <span data-lrn-qe-input="waiting_message"></span>
+            </div>
+            <div class="lrn-qe-col-xs-12 lrn-qe-col-sm-6">
+                <span data-lrn-qe-input="instant_feedback" class="lrn-qe-inline-block"></span>
+                <span data-lrn-qe-label="instant_feedback" class="lrn-qe-inline-block"></span>
+            </div>
+        </div>
+    </div>
+</div>

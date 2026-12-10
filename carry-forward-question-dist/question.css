@@ -1,0 +1,110 @@
+/*!******************************************************************************************************************!*\
+  !*** css ../node_modules/css-loader/dist/cjs.js!../node_modules/sass-loader/dist/cjs/index.js!../scss/main.scss ***!
+  \******************************************************************************************************************/
+.lrn-cfq {
+  /*********************************************************
+  Styles for the carry-forward custom question.
+  Everything is nested under .lrn-cfq (see main.scss) and prefixed with lrn-cfq-
+  so nothing leaks into the host page or Learnosity's own UI.
+  ************************************************************/
+}
+.lrn-cfq-carried {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-left: 4px solid #1f6feb;
+  background: #f1f6ff;
+  border-radius: 2px;
+  line-height: 1.5;
+}
+.lrn-cfq-carried--preview {
+  border-left-color: #b26a00;
+  background: #fff7e6;
+}
+.lrn-cfq-carried-text p {
+  margin: 0;
+}
+.lrn-cfq-value {
+  font-weight: 700;
+  white-space: nowrap;
+}
+.lrn-cfq-preview-note {
+  margin-top: 6px;
+  font-size: 0.85em;
+  color: #6b4b00;
+}
+.lrn-cfq-preview-badge {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: #b26a00;
+  color: #fff;
+  font-size: 0.8em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.lrn-cfq-status {
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  border-radius: 2px;
+  font-size: 0.95em;
+}
+.lrn-cfq-status--waiting, .lrn-cfq-status--info {
+  background: #f3f3f3;
+  color: #333;
+}
+.lrn-cfq-status--error {
+  background: #fdecea;
+  color: #8a1c13;
+}
+.lrn-cfq-options {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.lrn-cfq-option {
+  margin: 0 0 6px;
+  padding: 6px 8px;
+  border: 1px solid #d0d0d0;
+  border-radius: 3px;
+}
+.lrn-cfq-option label {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  cursor: pointer;
+}
+.lrn-cfq-option input {
+  margin-top: 3px;
+}
+.lrn-cfq-option--correct {
+  border-color: #2e7d32;
+  background: #edf7ee;
+}
+.lrn-cfq-option--incorrect {
+  border-color: #c62828;
+  background: #fdecea;
+}
+.lrn-cfq-numeric {
+  width: 10em;
+  padding: 4px 6px;
+  font-size: 1em;
+}
+.lrn-cfq-unit {
+  margin-left: 6px;
+}
+.lrn-cfq-input--disabled {
+  opacity: 0.55;
+}
+.lrn-cfq-input--disabled label {
+  cursor: not-allowed;
+}
+.lrn-cfq-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
